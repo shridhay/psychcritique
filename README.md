@@ -9,7 +9,7 @@ Resources
 
 3. Open a terminal and navigate to the project folder:
 ```
-cd downloads/hricritiq-main
+cd downloads/psychcritique-main
 ```
 
 3. Create a virtual environment:

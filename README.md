@@ -1,6 +1,8 @@
 # 🧠⚡💬
 
-A Streamlit chatbot for critiquing Psychology User studies using Google's Gemini & Vertex AI Platforms.
+A Streamlit chatbot for critiquing Psychology User studies using Google's Gemini & Vertex AI Platforms. No dialogue from this chatbot constitutes medical or clinical advise. It is important to note that this device is for research and educational purposes only, this device is not FDA approved for clinical use or otherwise.
+
+Resources
 ### How to run it on your own machine
 
 1. Download the code as a .zip file using the **"<> Code"** button above, then unzip it and place it in your downloads folder.
